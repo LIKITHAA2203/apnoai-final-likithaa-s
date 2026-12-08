@@ -3,6 +3,8 @@
 
 An AI-powered resume analyzer that evaluates resumes against job descriptions using Google's Gemini API.
 
+This project was created as part of the ApnoAI Internship Program
+
 ## Features
 - Resume analysis against job descriptions
 - ATS compatibility score
